@@ -35,7 +35,7 @@ p,dd,figcaption,small,.row span{color:var(--text)}
 .portrait{width:29%;flex:none;aspect-ratio:1;margin-right:3.5%;position:relative}
 .portrait div,.portrait:before,.portrait:after{position:absolute;inset:0;border-radius:50%}
 .portrait div{overflow:hidden;border:6px solid #fff;box-shadow:0 12px 40px #193d7521;background:#cbd6e8}
-.portrait img{position:absolute;width:242%;left:-34%;top:-132%;filter:brightness(1.22)}
+.portrait img{position:absolute;width:242%;left:-34%;top:-149%;filter:brightness(1.22)}
 .portrait:before,.portrait:after{content:'';border:1px solid #5389eb50;inset:-11px}
 .portrait:after{inset:-23px;border-color:#5389eb22}
 .wrap>section{padding-top:60px}
